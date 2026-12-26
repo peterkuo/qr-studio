@@ -71,3 +71,11 @@ node tools/preview.mjs
 - Beta 期僅 `en` 與 `zh-TW` 具完整進階控制項翻譯；轉正（移除 `Beta`）前須補齊其餘 16 語系翻譯、並執行 5 角色黑盒假人驗貨（Persona QA）。
 - 匯入／儲存含自訂上傳 Logo 的範本時，目前僅保存樣式與內建向量標誌（不含大型 base64 圖片，避免撐爆 `localStorage` 5MB 配額）。
 - 下一步：由常駐窗口「GH 發布員」依序單線建倉、推送、啟用 Pages 與投遞 `directory-queue`。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T13:11:28.338Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/qr-studio（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/qr-studio/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs qr-studio --sync --queue` 投遞至 `webApps` 待合批收錄。
