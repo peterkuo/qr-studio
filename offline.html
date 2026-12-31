@@ -1293,6 +1293,7 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; }
       <p dir="ltr" lang="en">QR matrix encoding uses <strong>@paulmillr/qr</strong> 0.3.0 (MIT License, © 2023 Paul Miller, paulmillr.com). All icon marks and styling are original vector assets.</p>
     </details>
     <footer>
+      <p class="help-share-row"><button type="button" id="helpShareApp" class="help-share-app" data-text="shareApp">Share this app</button></p>
       <p data-text="author"></p>
       <div class="footer-links">
         <a id="feedback" href="https://peterkuo.github.io/webApps/feedback/?app=qr-studio&amp;lang=en" target="_blank" rel="noopener noreferrer" data-text="feedback">Report issue / suggestion / wish</a>
@@ -1323,7 +1324,7 @@ SOFTWARE.</pre></details>
 
   <div id="toast" popover="manual" role="status" aria-live="polite"></div>
 <script>
-const RELEASE = 'v001';
+const RELEASE = 'v002';
 </script>
 <script>
 'use strict';
@@ -1468,7 +1469,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Share this app"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -1609,7 +1611,8 @@ const messages = {
     "logoStar": "星形",
     "logoHeart": "愛心",
     "logoPin": "地標",
-    "logoCup": "咖啡"
+    "logoCup": "咖啡",
+    "shareApp": "分享這個 App"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -1750,7 +1753,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "分享这个 App"
   },
   "ja": {
     "name": "日本語",
@@ -1891,7 +1895,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "このアプリを共有"
   },
   "ko": {
     "name": "한국어",
@@ -2032,7 +2037,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "이 앱 공유하기"
   },
   "es": {
     "name": "Español",
@@ -2173,7 +2179,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Compartir esta app"
   },
   "pt": {
     "name": "Português",
@@ -2314,7 +2321,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Compartilhar este app"
   },
   "fr": {
     "name": "Français",
@@ -2455,7 +2463,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Partager cette app"
   },
   "de": {
     "name": "Deutsch",
@@ -2596,7 +2605,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Diese App teilen"
   },
   "it": {
     "name": "Italiano",
@@ -2737,7 +2747,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Condividi questa app"
   },
   "ru": {
     "name": "Русский",
@@ -2878,7 +2889,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Поделиться приложением"
   },
   "tr": {
     "name": "Türkçe",
@@ -3019,7 +3031,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Bu uygulamayı paylaş"
   },
   "ar": {
     "name": "العربية",
@@ -3160,7 +3173,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "شارك هذا التطبيق"
   },
   "hi": {
     "name": "हिन्दी",
@@ -3301,7 +3315,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "यह ऐप शेयर करें"
   },
   "bn": {
     "name": "বাংলা",
@@ -3442,7 +3457,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "এই অ্যাপটি শেয়ার করুন"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -3583,7 +3599,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Bagikan aplikasi ini"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -3724,7 +3741,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Chia sẻ ứng dụng này"
   },
   "th": {
     "name": "ไทย",
@@ -3865,7 +3883,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "แชร์แอปนี้"
   }
 };
 
@@ -6217,6 +6236,20 @@ initLogoPresets();
 applyStyleDefaults();
 initialSnapshot = workspaceSnapshot();
 translate();
+
+;(() => {
+  const b = typeof document !== 'undefined' && document.getElementById('helpShareApp');
+  if (!b || b.dataset.boundShareApp) return;
+  b.dataset.boundShareApp = '1';
+  b.addEventListener('click', async () => {
+    const u = (location.protocol === 'http:' || location.protocol === 'https:') ? (location.origin + location.pathname) : location.href;
+    const title = document.title || '';
+    try {
+      if (navigator.share) { await navigator.share({ title, url: u }); return; }
+    } catch (e) { if (e && e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(u); } catch { window.prompt('URL', u); }
+  });
+})();
 </script>
 </body>
 </html>

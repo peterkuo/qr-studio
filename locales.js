@@ -140,7 +140,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Share this app"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -281,7 +282,8 @@ const messages = {
     "logoStar": "星形",
     "logoHeart": "愛心",
     "logoPin": "地標",
-    "logoCup": "咖啡"
+    "logoCup": "咖啡",
+    "shareApp": "分享這個 App"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -422,7 +424,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "分享这个 App"
   },
   "ja": {
     "name": "日本語",
@@ -563,7 +566,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "このアプリを共有"
   },
   "ko": {
     "name": "한국어",
@@ -704,7 +708,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "이 앱 공유하기"
   },
   "es": {
     "name": "Español",
@@ -845,7 +850,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Compartir esta app"
   },
   "pt": {
     "name": "Português",
@@ -986,7 +992,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Compartilhar este app"
   },
   "fr": {
     "name": "Français",
@@ -1127,7 +1134,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Partager cette app"
   },
   "de": {
     "name": "Deutsch",
@@ -1268,7 +1276,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Diese App teilen"
   },
   "it": {
     "name": "Italiano",
@@ -1409,7 +1418,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Condividi questa app"
   },
   "ru": {
     "name": "Русский",
@@ -1550,7 +1560,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Поделиться приложением"
   },
   "tr": {
     "name": "Türkçe",
@@ -1691,7 +1702,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Bu uygulamayı paylaş"
   },
   "ar": {
     "name": "العربية",
@@ -1832,7 +1844,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "شارك هذا التطبيق"
   },
   "hi": {
     "name": "हिन्दी",
@@ -1973,7 +1986,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "यह ऐप शेयर करें"
   },
   "bn": {
     "name": "বাংলা",
@@ -2114,7 +2128,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "এই অ্যাপটি শেয়ার করুন"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -2255,7 +2270,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Bagikan aplikasi ini"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -2396,7 +2412,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "Chia sẻ ứng dụng này"
   },
   "th": {
     "name": "ไทย",
@@ -2537,7 +2554,8 @@ const messages = {
     "logoStar": "Star",
     "logoHeart": "Heart",
     "logoPin": "Location",
-    "logoCup": "Coffee"
+    "logoCup": "Coffee",
+    "shareApp": "แชร์แอปนี้"
   }
 };
 
